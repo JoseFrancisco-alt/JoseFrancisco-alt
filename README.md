@@ -43,6 +43,15 @@ public class JoseFrancisco {
 | [**BookSmart Desktop**](https://github.com/JoseFrancisco-alt/BookSmart4) | Sistema de biblioteca desktop com DAO, regras de empréstimo e testes | Java · Swing · JDBC · MySQL |
 | [**Portfólio de fotografia**](https://github.com/avila-jf/avila-jf.github.io) | Site com galeria automática, imagens otimizadas e deploy contínuo | Astro · JavaScript · GitHub Actions |
 
+## Projetos para conhecer
+
+| Projeto | O que você pode ver |
+| --- | --- |
+| [Alcquimia Bar](https://josefrancisco-alt.github.io/artur-bartender/) | Portfólio profissional com galeria e contato para eventos. |
+| [Manal Controle · demo](https://github.com/JoseFrancisco-alt/manal-controle-demo) | Interface de gestão de fichas de aplicação e abastecimento. |
+| [BookSmart Web](https://github.com/JoseFrancisco-alt/booksmartweb) | API de biblioteca em Java com Spring Boot e MySQL. |
+| [Sofiarte](https://github.com/JoseFrancisco-alt/sofiarte) | Portfólio de tatuagem com galeria de trabalhos e cicatrizações. |
+
 ## Estatísticas
 
 <div align="center">
